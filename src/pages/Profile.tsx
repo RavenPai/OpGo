@@ -10,7 +10,7 @@ const plugins: PluginCardProps[] = [
   { name: "May Yu Ya Myet Chare", description: "2022-MIIT-CSE-001\nBranch Instructions & Data Flow", icon: "🔀" },
   { name: "Ingyin May", description: "2022-MIIT-CSE-016\nPresentation", icon: "🎤" },
   { name: "Myat Mon Mon Zaw", description: "2022-MIIT-CSE-027\nFrontend Development", icon: "💻" },
-  { name: "Pai Min Thway", description: "2022-MIIT-CSE-002\nBranch Instructions & Data Flow", icon: "🔀" },
+  { name: "Pai Min Th", description: "2022-MIIT-CSE-002\nBranch Instructions & Data Flow", icon: "🔀" },
   { name: "Moe Htet Aung", description: "2022-MIIT-CSE-017\nPowerPoint & Documentation", icon: "📑" },
   { name: "Thi Thi Htun", description: "2022-MIIT-CSE-032\nPowerPoint & Documentation", icon: "📑" },
   { name: "Ei Kinsanar Thwe", description: "2022-MIIT-CSE-004\nFrontend Development", icon: "💻" },
